@@ -1,1 +1,1 @@
-# Sound-based-fault-diagnosis-thesis
+# Sound-Based-Fault-Diagnosis-Thesis
